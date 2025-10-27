@@ -1,0 +1,10 @@
+https://github.com/Shagat-1/TP3
+
+Aquí se pueden ver los diagramas en archivos individuales
+
+Intenté subir el archivo a Github pero tiene un límite de 25MB... así que dejo el link de GoogleDrive
+
+https://drive.google.com/drive/u/0/folders/1Xw4sHhpgtR46gxAQkYws8RIzHrbs0cWs
+
+Si no funciona probar:
+https://drive.google.com/drive/folders/1Xw4sHhpgtR46gxAQkYws8RIzHrbs0cWs?usp=drive_link
